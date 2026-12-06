@@ -1,0 +1,20 @@
+# 默认忽略所有文件
+*
+
+# 允许遍历子目录（否则子目录内的 .cpp / Excel 也会被忽略）
+!*/
+*.dSYM/
+
+# 保留仓库配置与说明文件
+!.gitignore
+!/README.md
+
+# 仅允许 C++ 源码和 Excel 文件进入 Git
+!*.cpp
+!*.xlsx
+!*.xls
+!*.xlsm
+!*.xlsb
+
+# 排除 Excel 打开时生成的临时锁文件
+~$*
